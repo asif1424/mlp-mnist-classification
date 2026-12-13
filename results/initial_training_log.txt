@@ -1,0 +1,30 @@
+epoch  1 | train loss 0.2289 acc 0.9341 | val loss 0.1135 acc 0.9647 | grad norm 0.842 | lr 1.0e-03
+epoch  2 | train loss 0.1020 acc 0.9684 | val loss 0.0837 acc 0.9742 | grad norm 0.634 | lr 1.0e-03
+epoch  3 | train loss 0.0734 acc 0.9774 | val loss 0.0723 acc 0.9765 | grad norm 0.534 | lr 1.0e-03
+epoch  4 | train loss 0.0578 acc 0.9821 | val loss 0.0721 acc 0.9785 | grad norm 0.475 | lr 1.0e-03
+epoch  5 | train loss 0.0505 acc 0.9834 | val loss 0.0711 acc 0.9763 | grad norm 0.451 | lr 1.0e-03
+epoch  6 | train loss 0.0405 acc 0.9870 | val loss 0.0702 acc 0.9778 | grad norm 0.398 | lr 1.0e-03
+epoch  7 | train loss 0.0356 acc 0.9883 | val loss 0.0674 acc 0.9792 | grad norm 0.373 | lr 1.0e-03
+epoch  8 | train loss 0.0313 acc 0.9893 | val loss 0.0658 acc 0.9812 | grad norm 0.355 | lr 1.0e-03
+epoch  9 | train loss 0.0290 acc 0.9898 | val loss 0.0678 acc 0.9807 | grad norm 0.347 | lr 1.0e-03
+epoch 10 | train loss 0.0262 acc 0.9911 | val loss 0.0681 acc 0.9788 | grad norm 0.310 | lr 1.0e-03
+epoch 11 | train loss 0.0231 acc 0.9915 | val loss 0.0626 acc 0.9820 | grad norm 0.301 | lr 1.0e-03
+epoch 12 | train loss 0.0223 acc 0.9925 | val loss 0.0623 acc 0.9817 | grad norm 0.293 | lr 1.0e-03
+epoch 13 | train loss 0.0197 acc 0.9932 | val loss 0.0619 acc 0.9823 | grad norm 0.272 | lr 1.0e-03
+epoch 14 | train loss 0.0192 acc 0.9936 | val loss 0.0679 acc 0.9810 | grad norm 0.262 | lr 1.0e-03
+epoch 15 | train loss 0.0183 acc 0.9934 | val loss 0.0614 acc 0.9827 | grad norm 0.261 | lr 1.0e-03
+epoch 16 | train loss 0.0149 acc 0.9949 | val loss 0.0646 acc 0.9822 | grad norm 0.223 | lr 1.0e-03
+epoch 17 | train loss 0.0157 acc 0.9949 | val loss 0.0671 acc 0.9813 | grad norm 0.222 | lr 1.0e-03
+epoch 18 | train loss 0.0163 acc 0.9947 | val loss 0.0699 acc 0.9815 | grad norm 0.227 | lr 1.0e-03
+epoch 19 | train loss 0.0156 acc 0.9946 | val loss 0.0677 acc 0.9822 | grad norm 0.224 | lr 1.0e-03
+epoch 20 | train loss 0.0094 acc 0.9970 | val loss 0.0550 acc 0.9840 | grad norm 0.156 | lr 5.0e-04
+epoch 21 | train loss 0.0068 acc 0.9978 | val loss 0.0592 acc 0.9845 | grad norm 0.126 | lr 5.0e-04
+epoch 22 | train loss 0.0065 acc 0.9978 | val loss 0.0598 acc 0.9847 | grad norm 0.129 | lr 5.0e-04
+epoch 23 | train loss 0.0061 acc 0.9981 | val loss 0.0567 acc 0.9865 | grad norm 0.124 | lr 5.0e-04
+epoch 24 | train loss 0.0047 acc 0.9985 | val loss 0.0613 acc 0.9865 | grad norm 0.100 | lr 5.0e-04
+epoch 25 | train loss 0.0041 acc 0.9987 | val loss 0.0595 acc 0.9858 | grad norm 0.091 | lr 2.5e-04
+epoch 26 | train loss 0.0028 acc 0.9993 | val loss 0.0611 acc 0.9857 | grad norm 0.069 | lr 2.5e-04
+epoch 27 | train loss 0.0025 acc 0.9994 | val loss 0.0601 acc 0.9867 | grad norm 0.068 | lr 2.5e-04
+epoch 28 | train loss 0.0029 acc 0.9993 | val loss 0.0583 acc 0.9855 | grad norm 0.065 | lr 2.5e-04
+
+best epoch 20: val acc 0.9840 (34s)

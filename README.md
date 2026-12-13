@@ -7,8 +7,9 @@ with a leak-free validation protocol, controlled experiments, baselines and mult
 regression and 98.04% for a single-hidden-layer network trained the same way.
 
 All numbers below come from one complete run of [`mlp_mnist.ipynb`](mlp_mnist.ipynb) on a Colab T4 GPU. The
-notebook is stored with its outputs, and the full printed summary is in
-[`results/results_summary.txt`](results/results_summary.txt).
+notebook is stored with its outputs. The full summary printed at the end of that run (every training run,
+per-class metrics, confusion matrix, size and latency) is in [`results/results_summary.txt`](results/results_summary.txt);
+the script [`mlp_mnist.py`](mlp_mnist.py) prints the same summary.
 
 ---
 
@@ -146,23 +147,28 @@ Many misclassified digits are ambiguous even to a human reader (an open 4 that r
 [`mlp_mnist.ipynb` in Colab](https://colab.research.google.com/github/asif1424/mlp-mnist-classification/blob/main/mlp_mnist.ipynb),
 choose *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*. A full run takes about 17 minutes.
 
-**Locally:**
+**Locally, as a script or a notebook:**
 
 ```bash
 git clone https://github.com/asif1424/mlp-mnist-classification.git
 cd mlp-mnist-classification
 pip install -r requirements.txt
-jupyter lab mlp_mnist.ipynb
+
+python mlp_mnist.py            # full run: prints every result, saves the figures to figures/
+python mlp_mnist.py --quick    # 2 epochs per run: checks the pipeline in a few minutes
+jupyter lab mlp_mnist.ipynb    # or step through the notebook
 ```
 
-MNIST downloads automatically on the first run. Set `QUICK = True` in the first code cell for a check of the whole
-pipeline in a few minutes (its numbers are not meaningful).
+MNIST downloads automatically on the first run. The numbers from a `--quick` run (or `QUICK = True` in the
+notebook) are not meaningful; it only checks that everything runs. On a CPU the full run takes considerably
+longer than on a GPU.
 
 ## Repository contents
 
 | Path | Content |
 |---|---|
 | [`mlp_mnist.ipynb`](mlp_mnist.ipynb) | The complete notebook, with the outputs of the run reported here |
+| [`mlp_mnist.py`](mlp_mnist.py) | The same code as a script: runs every step, saves the figures and prints the full summary |
 | [`results/results_summary.txt`](results/results_summary.txt) | Every training run, the selected configuration, test results, per-class metrics and confusion matrix |
 | [`results/initial_training_log.txt`](results/initial_training_log.txt) | Epoch-by-epoch log of the first training run |
 | [`figures/`](figures/) | All figures produced by the notebook |
